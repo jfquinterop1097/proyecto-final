@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Desperdicio de Agua</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body{
+    background:#f4f9ff;
+    color:#333;
+}
+
+header{
+    background:linear-gradient(135deg,#0077cc,#00bfff);
+    color:white;
+    text-align:center;
+    padding:70px 20px;
+}
+
+header h1{
+    font-size:55px;
+    margin-bottom:10px;
+}
+
+header h2{
+    font-size:25px;
+    font-weight:normal;
+}
+
+.botones{
+    margin-top:30px;
+}
+
+.btn{
+    text-decoration:none;
+    color:white;
+    background:#005fa3;
+    padding:12px 25px;
+    border-radius:30px;
+    margin:10px;
+    display:inline-block;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#003d6b;
+    transform:translateY(-3px);
+}
+
+.banner img{
+    width:100%;
+    height:500px;
+    object-fit:cover;
+}
+
+.contenedor{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+    padding:50px 0;
+}
+
+.seccion{
+    margin-bottom:50px;
+}
+
+.seccion h2{
+    color:#0077cc;
+    margin-bottom:20px;
+    border-left:6px solid #0077cc;
+    padding-left:15px;
+}
+
+.seccion p{
+    line-height:1.8;
+    text-align:justify;
+}
+
+.tarjetas{
+    display:flex;
+    flex-wrap:wrap;
+    gap:20px;
+    margin-top:30px;
+}
+
+.tarjeta{
+    flex:1;
+    min-width:300px;
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.tarjeta h3{
+    color:#0077cc;
+    margin-bottom:15px;
+}
+
+.tarjeta ul{
+    padding-left:20px;
+}
+
+.tarjeta li{
+    margin-bottom:10px;
+}
+
+.imagenes{
+    display:flex;
+    flex-wrap:wrap;
+    gap:20px;
+    justify-content:center;
+    margin-top:30px;
+}
+
+.imagenes img{
+    width:350px;
+    height:250px;
+    object-fit:cover;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.15);
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:25px;
+    background:white;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+table th{
+    background:#0077cc;
+    color:white;
+    padding:15px;
+}
+
+table td{
+    padding:15px;
+    text-align:center;
+    border:1px solid #ddd;
+}
+
+footer{
+    background:#003b63;
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+footer p{
+    margin-top:10px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>💧 Water Waste</h1>
+    <h2>💧 Desperdicio de Agua</h2>
+
+    <p>
+        Un problema que afecta al planeta y a las futuras generaciones.
+    </p>
+
+    <div class="botones">
+        <a href="#informacion" class="btn">Learn More</a>
+        <a href="#soluciones" class="btn">Save Water</a>
+    </div>
+</header>
+
+<section class="banner">
+    <img src="https://images.unsplash.com/photo-1548839140-29a749e1cf4d?auto=format&fit=crop&w=1400&q=80" alt="Agua">
+</section>
+
+<div class="contenedor">
+
+    <section class="seccion" id="informacion">
+        <h2>Introducción</h2>
+
+        <p>
+            El agua es uno de los recursos naturales más importantes para la vida.
+            Sin embargo, millones de litros se desperdician diariamente debido a
+            fugas, consumo excesivo y falta de conciencia ambiental. Aunque gran
+            parte del planeta está cubierta por agua, solo una pequeña cantidad
+            es apta para el consumo humano, por lo que su cuidado es fundamental.
+        </p>
+    </section>
+
+    <section class="tarjetas">
+
+        <div class="tarjeta">
+            <h3>Principales Causas</h3>
+
+            <ul>
+                <li>Fugas en tuberías y llaves.</li>
+                <li>Duchas demasiado largas.</li>
+                <li>Lavado de vehículos con manguera.</li>
+                <li>Mal uso del agua en los hogares.</li>
+                <li>Falta de mantenimiento hidráulico.</li>
+            </ul>
+        </div>
+
+        <div class="tarjeta">
+            <h3>Consecuencias</h3>
+
+            <ul>
+                <li>Escasez de agua potable.</li>
+                <li>Daños a ecosistemas naturales.</li>
+                <li>Aumento en el costo de los servicios.</li>
+                <li>Disminución de reservas hídricas.</li>
+                <li>Problemas para futuras generaciones.</li>
+            </ul>
+        </div>
+
+    </section>
+
+    <section class="seccion">
+
+        <h2>Galería</h2>
+
+        <div class="imagenes">
+
+            <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80">
+
+            <img src="https://images.unsplash.com/photo-1527066236128-2ff79f7b9705?auto=format&fit=crop&w=800&q=80">
+
+            <img src="https://images.unsplash.com/photo-1515694346937-94d85e41e6f0?auto=format&fit=crop&w=800&q=80">
+
+        </div>
+
+    </section>
+
+    <section class="seccion">
+
+        <h2>Consumo Aproximado de Agua</h2>
+
+        <table>
+
+            <tr>
+                <th>Actividad</th>
+                <th>Consumo de Agua</th>
+            </tr>
+
+            <tr>
+                <td>Ducha de 10 minutos</td>
+                <td>200 Litros</td>
+            </tr>
+
+            <tr>
+                <td>Cepillarse los dientes con la llave abierta</td>
+                <td>12 Litros</td>
+            </tr>
+
+            <tr>
+                <td>Lavar un automóvil con manguera</td>
+                <td>500 Litros</td>
+            </tr>
+
+            <tr>
+                <td>Fuga de una llave</td>
+                <td>30 Litros por día</td>
+            </tr>
+
+            <tr>
+                <td>Riego de jardín durante 15 minutos</td>
+                <td>150 Litros</td>
+            </tr>
+
+        </table>
+
+    </section>
+
+    <section class="seccion" id="soluciones">
+
+        <h2>Posibles Soluciones</h2>
+
+        <p>
+            Para reducir el desperdicio de agua es importante reparar fugas
+            rápidamente, disminuir el tiempo de las duchas, cerrar las llaves
+            cuando no se estén utilizando y fomentar hábitos de consumo
+            responsable en los hogares, colegios y empresas.
+        </p>
+
+        <br>
+
+        <p>
+            Cada pequeña acción cuenta. Ahorrar agua hoy significa garantizar
+            este recurso para las futuras generaciones y proteger el medio ambiente.
+        </p>
+
+    </section>
+
+</div>
+
+<footer>
+    <h3>Proyecto: Desperdicio de Agua</h3>
+    <p>Ingeniería de Sistemas | 2026</p>
+</footer>
+
+</body>
+</html>
